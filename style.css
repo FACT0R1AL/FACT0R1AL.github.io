@@ -1,4 +1,5 @@
 @page{size:1280px 720px;margin:0}*{margin:0;padding:0;box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 body{font-family:"Noto Sans KR",sans-serif;color:#171412;word-break:keep-all;-webkit-print-color-adjust:exact}
 section{width:1280px;height:720px;position:relative;overflow:hidden;background:#fbfbf9;page-break-after:always}
 .m,.hd,.toc .m{font-family:"IBM Plex Mono","Noto Sans KR",monospace}
